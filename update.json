@@ -1,15 +1,15 @@
 {
-  "version": "1.2.0",
-  "notes": "v1.2.0 — Actualización oficial multiplataforma (Windows & Linux) con preservación completa de datos locales y en la nube, tablero Kanban 100% expandido y optimización de RAM/CPU.",
-  "pub_date": "2026-12-02T16:24:13.432Z",
+  "version": "1.2.1",
+  "notes": "v1.2.1 — Actualización oficial multiplataforma (Windows & Linux) con preservación completa de datos locales y en la nube, tablero Kanban 100% expandido y optimización de RAM/CPU.",
+  "pub_date": "2026-12-02T16:54:37.223Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWG5LNisxblRuRmMrajNlcWhZWjNTOEM1RktVUVlRNTFDVXJWNlBQVXJ0MUJTcEFaRjhBU1QyNHZDM2ZreTRCd1RacjNnWm5XVmFITTdFUVVKQnZtdnppTDg0QmhsOWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI4NTY1CWZpbGU6RGVzdGlueUthbmJhbl8xLjIuMF94NjQtc2V0dXAuZXhlCmV0cFVia3d4M0ZqNm9ETkZyenhvWC9YRU5NQkVWMGN3anphT055aXZ4amJaajliR05qMG10S0RIODBLVUJreWFRQ3JrQVp6dHRhSjJYampRMGJYMEFnPT0K",
-      "url": "https://github.com/ElGlower/DestinyOwners-Releases/releases/download/v1.2.0/DestinyKanban_1.2.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWG5LNisxblRuRlZZZ0YycVZzci91eEJ0WVQzSVJwck12bzZNMDdlbGQwR0NnSHIzeFR3V2doMHVYRU1CUjVjMWJvUjFwZVg0a2JzM1dFSExyTFU3T2FvUkJ6UE45dFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjMwNDE0CWZpbGU6RGVzdGlueUthbmJhbl8xLjIuMV94NjQtc2V0dXAuZXhlCmdheUd5QzkwYm1NT0tmK3pHeUlYenVQRkd3SGVHcTQ0VTVEQmR2WGtxY1V3b0dDTWZORG5nazJiNnFQU0ZiQ0UwREtYcWNtL3ZxUU8zc3VzYlU2Q0FnPT0K",
+      "url": "https://github.com/ElGlower/DestinyOwners-Releases/releases/download/v1.2.1/DestinyKanban_1.2.1_x64-setup.exe"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWG5LNisxblRuRmRqQ3BsSFR4N1pHMlhFZFlXUU4wb2VlSXlNNlBrZzZhSG1LQjNYbVZESzJmTG1yRHBXbzVJdXlVVnZVYmg1MUxwUkl6aUpIVmM0NVlRS3JMVTVNYkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI4MzY0CWZpbGU6RGVzdGlueUthbmJhbl8xLjIuMF9hbWQ2NC5BcHBJbWFnZQpYR2VYSjFrRTRMQUdaUHFRdU95SWFsanVIeFdPeTFZNUdCQzF6YjVMQmM0b3ZtdU92dThNdnI0OEZXb2NSTEhEeXNaNlpvdjA3aldnQ1lrNlFqdEFEQT09Cg==",
-      "url": "https://github.com/ElGlower/DestinyOwners-Releases/releases/download/v1.2.0/DestinyKanban_1.2.0_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWG5LNisxblRuRmFHKzN4akM5dFRmZUpUeHpFbmRNZEZWdzdEbUFncjArOUYvV09FbmZrVTRueG95MW40OWJlZTJuNHhWQlZHbVBnVnNFRHRQNU9pUlE3cUwrOWY1OHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjMwMzg3CWZpbGU6RGVzdGlueUthbmJhbl8xLjIuMV9hbWQ2NC5BcHBJbWFnZQpqWG5JTzJyalF2QTh1QnY0WlNzQnlvMmE0bGNVaGVSbHhwNThkaHQ0OVQ2T2xaSUtYVW8zWGc0UElrZkR0ZklGQnZNYnRQMytaTjAvYkJJcGpzM0JEUT09Cg==",
+      "url": "https://github.com/ElGlower/DestinyOwners-Releases/releases/download/v1.2.1/DestinyKanban_1.2.1_amd64.AppImage"
     }
   }
 }
