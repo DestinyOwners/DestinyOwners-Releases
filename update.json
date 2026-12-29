@@ -1,15 +1,15 @@
 {
-  "version": "1.3.0",
-  "notes": "Guardado seguro, checklist y comentarios\n- fix: Dos personas pueden editar a la vez sin pisarse los cambios\n- fix: Cambiar rápido de tablero ya no mezcla tareas\n- fix: Ya no se entra en una cuenta si no se puede verificar la contraseña\n- feat: Checklist y comentarios dentro de cada tarea\n- feat: Límite de tareas por columna\n- feat: Búsqueda por título, descripción, ID o integrante\n- feat: Insignia en las tarjetas que cambió Claude o Antigravity\n- chore: Fuera archivos y dependencias que no se usaban",
-  "pub_date": "2026-12-28T19:40:51.592Z",
+  "version": "1.4.0",
+  "notes": "Antes de actualizar, ten tu contraseña nueva\n- chore: La contraseña de antes ya no sirve. Un owner te da otra en privado y al entrar eliges la tuya\n- chore: Si aún no la tienes, pulsa «Posponer para más tarde» y sigue con tu versión hasta que te la den\n- feat: Cada persona entra con su cuenta y los permisos se comprueban en el servidor\n- feat: La ventana es nativa: ya no lleva navegador, WebView ni JavaScript dentro\n- feat: Mismas pantallas y temas, reescritos en Rust. Hay que elegir otra vez el tema\n- fix: Sin internet, la app abre con los tableros guardados\n- fix: Deshacer en el pizarrón ya no se cruza con lo que mueven los demás\n- fix: Los trazos a mano del pizarrón se pueden cambiar de tamaño\n- fix: Los pagarés y recibos se abren como PDF en tu lector de siempre\n- chore: Conectar Claude y Antigravity ya no necesita Node",
+  "pub_date": "2026-12-29T16:36:19.690Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWG5LNisxblRuRlhXcDZCL2IrczBHUFBHbHVnL0E2dmRwbHkyMlFiZldINVRIOXJRMFpLMS9DSGo2K2RiaFVud3pOSHVVOXZYTGRZdFBpVVNlNld4dk9sdHN4cW8xQnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDg2NzgxCWZpbGU6RGVzdGlueUthbmJhbl8xLjMuMF94NjQtc2V0dXAuZXhlCkdXZW1pd0NCaFdtMTZSdGNNRjk4S2ZYWWdlVjI0aDF6aFdDdmc5RmpKbUwwSjRDclBhMEZQR2ZPVkh1RDdPam9WSmt4ZXhBNERsUnFrZGFRbXVZeURRPT0K",
-      "url": "https://github.com/ElGlower/DestinyOwners-Releases/releases/download/v1.3.0/DestinyKanban_1.3.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIERlc3RpbnlLYW5iYW4KUlVUWG5LNisxblRuRlIrckY2U1htWDY4YXVZMTBpZWVTZmR2NFhaZmMxWitTd0VDVkdCb3paZHFiSk5Ja3NqQXhBc0sxZXpldklqaU9BQ3VCOWxEQ09wbWROU0lXS08rVXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTYyMTU5CWZpbGU6RGVzdGlueUthbmJhbl8xLjQuMF94NjQtc2V0dXAuZXhlCmdhRitZY2c4L2ZKeFdOS2ZISS9kMjAwNEptdVNoTTBaTWJ6SVkwOWhzaTBNaWpPTUxlYmdFZHlVcXNuZTZuSEtrNFE5R3grTWR6dUlPWDNoQmRHbUFBPT0K",
+      "url": "https://github.com/ElGlower/DestinyOwners-Releases/releases/download/v1.4.0/DestinyKanban_1.4.0_x64-setup.exe"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWG5LNisxblRuRmNrN0grcTJZdHZmaWlJK2pGNUlFKzUxYzgwaHAvd0JmRXpVVUhIbFNHRTRTQmhmeFhJbXZqZlVwK0NJL0pLSU9vR2VYSWtGdHpTY0N4Q2cvci9aSnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDg2NzA2CWZpbGU6RGVzdGlueUthbmJhbl8xLjMuMF9hbWQ2NC5BcHBJbWFnZQp1K0lrbU44d2dyajNwMXZxZlFoaVJ3VVF0RmgvNTJpbjJaMHQrUVZqeUlYSjRQYmNjOEw3MVlsbWJHQTY1ejJaZkRqNm5OYmN4OEtLQ0ZzMngxUURBdz09Cg==",
-      "url": "https://github.com/ElGlower/DestinyOwners-Releases/releases/download/v1.3.0/DestinyKanban_1.3.0_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIERlc3RpbnlLYW5iYW4KUlVUWG5LNisxblRuRmZUckFzVVRscUN0eDBXcTEyRXgxMjJGbXp0ZVRtZGROWEc3YjZqaUEzVTluS21qNzFtRDdLUzFTTnk3Z2RxQTZ5eVNpUUNtcXdpL21ZVGwwSXhPRUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTYyMDI0CWZpbGU6RGVzdGlueUthbmJhbl8xLjQuMF9hbWQ2NC5BcHBJbWFnZQo5a0J5Qy9vM25abXlqOGVMUE51a1JONTdkcGx3U3A4RS9qV0JxbnZkb2lqaUdEN3NYMUpNTkV2VXlyd2lrOVZkelhLTXl0aUg2c2pUK0ZDK0F3WENEUT09Cg==",
+      "url": "https://github.com/ElGlower/DestinyOwners-Releases/releases/download/v1.4.0/DestinyKanban_1.4.0_amd64.AppImage"
     }
   }
 }
